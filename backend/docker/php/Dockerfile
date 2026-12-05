@@ -1,4 +1,4 @@
-FROM php:8.5-fpm@sha256:c34bcf437ed61bd5e4c1114494eaf1ffd54253bce2b95d263bfa18b350ee8432
+FROM php:8.6-fpm@sha256:df9ead21fc3a43c80587a5461db3b859b0f6e3effe5da33a22fc762d5d8a4364
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends git unzip libzip-dev \
